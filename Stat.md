@@ -11,7 +11,7 @@ feat | Information
 feat | Information
 --- | ---
 AddAmount(string statId , int amount) | modify base amount of stat 修改基礎數值
-AddModifier(string statId , ModifierType modifierType , int amount) | create a modifer in stat 新增修改器給數值
+AddModifier(string statId , `ModifierType` modifierType , int amount) | create a modifer in stat 新增修改器給數值
 CreateStat(string ownerId , string dataId , int amount) | create a stat 建立數值
 RemoveAllModifier(string statId) | Remove all modifiers of stat 移除該數值上所有的修改器
 RemoveModifier(string statId , string modifierId) | remove a modifier by id 移除修改器
