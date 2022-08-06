@@ -14,7 +14,7 @@ feat | Information
 `AddModifier`(string statId , `ModifierType` modifierType , int amount) | create a modifer in stat 新增修改器給數值
 `CreateStat`(string ownerId , string dataId , int amount) | create a stat 建立數值
 `RemoveStat`(string id); | remove a stat , 移除一個數值
-`RemoveStatByOwner`(string ownerId); | remove stats of `Owner` , 移除`Onwer`的數值
+`RemoveStatsByOwner`(string ownerId); | remove stats of `Owner` , 移除`Onwer`的數值
 `RemoveAllModifier`(string statId) | Remove all modifiers of stat 移除該數值上所有的修改器
 `RemoveModifier`(string statId , string modifierId) | remove a modifier by id 移除修改器
 `SetAmount`(string statId , int amount) | set base amount of state 設定基礎數值
