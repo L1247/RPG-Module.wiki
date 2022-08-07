@@ -5,4 +5,4 @@ Welcome to the RPG-Module wiki!
 
 ## [Skill](https://github.com/L1247/RPG-Module/wiki/Skill)
 
-##[Combat](https://github.com/L1247/RPG-Module/wiki/Combat)
+## [Combat](https://github.com/L1247/RPG-Module/wiki/Combat)
